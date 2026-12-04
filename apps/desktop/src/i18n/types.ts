@@ -646,6 +646,7 @@ export interface Translations extends NoticeTranslations, BillingTranslations {
       failed: string
       kinds: { bundled: string; disk: string; runtime: string }
       installModal: {
+        runInBackground: string
         installFromGit: string
         reviewRepository: string
         repoPlaceholder: string

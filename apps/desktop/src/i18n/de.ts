@@ -799,6 +799,7 @@ export const deOverrides = {
         runtime: 'Laufzeit'
       },
       installModal: {
+        runInBackground: 'Im Hintergrund ausführen',
         installFromGit: 'Von Git installieren',
         reviewRepository: 'Repository prüfen',
         repoPlaceholder: 'https://github.com/owner/repo',
